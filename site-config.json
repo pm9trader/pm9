@@ -2,6 +2,11 @@
   "version": "20.16",
   "contactEmail": "pm9support@gmail.com",
   "telegramUrl": "https://t.me/pm9_fa",
+  "socialLinks": {
+    "instagramUrl": "https://instagram.com/pm9_fa",
+    "youtubeUrl": "",
+    "xUrl": ""
+  },
   "pricing": {
     "monthly": 4,
     "monthlyOriginal": "",
