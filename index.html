@@ -548,6 +548,14 @@
 
     @media(max-width:780px){.price-card.lifetime-card.featured{transform:none}.price-card.lifetime-card.featured:hover{transform:translateY(-4px)}}
 
+
+/* PM9 pricing alignment polish — consistent card baseline and restrained hover. */
+.pricing-grid{align-items:stretch!important;}
+.pricing-grid > .price-card{height:100%;min-height:100%;transform:none!important;align-self:stretch;}
+.pricing-grid > .price-card:hover{transform:translateY(-4px)!important;}
+.pricing-grid > .price-card.featured{transform:none!important;}
+.pricing-grid > .price-card.featured:hover{transform:translateY(-4px)!important;}
+@media (prefers-reduced-motion: reduce){.pricing-grid > .price-card,.pricing-grid > .price-card:hover,.pricing-grid > .price-card.featured,.pricing-grid > .price-card.featured:hover{transform:none!important;}}
 </style>
 
 <!-- PM9 SEO metadata -->
@@ -933,7 +941,6 @@
 <article class="price-card annual-card"><div aria-hidden="true" class="price-icon">◆</div><div class="price-label">لایسنس سالانه</div><h3>لایسنس سالانه</h3><div class="price-sub">۱۲ ماه اعتبار</div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="annual" hidden=""></del><strong data-price-value="annual">برای اطلاع از قیمت با پشتیبانی تماس بگیرید</strong></div><small data-price-unit="">USD</small></div><div class="price-note">پرداخت یک‌باره برای ۱۲ ماه دسترسی.</div><ul><li>اعتبار ۱۲ ماهه لایسنس</li><li>دسترسی کامل به امکانات PM9</li><li>امکان تمدید پس از پایان اعتبار</li><li>امکان استفاده از حداکثر ۲ حساب معاملاتی MT5 (دمو و/یا ریل) روی یک سیستم دارای لایسنس.</li></ul><a class="btn btn-ghost" data-purchase-link="" data-umami-event="license_request" data-umami-event-plan="annual" href="mailto:pm9support@gmail.com?subject=PM9%20Annual%20License">درخواست خرید لایسنس</a></article>
 <article class="price-card monthly-card"><div aria-hidden="true" class="price-icon">◷</div><div class="price-label">ماهانه</div><h3>لایسنس یک‌ماهه</h3><div class="price-sub">تعهد کوتاه‌مدت‌تر</div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="monthly" hidden=""></del><strong data-price-value="monthly">برای اطلاع از قیمت با پشتیبانی تماس بگیرید</strong></div><small data-price-unit="">USD</small></div><div class="price-note">دارای اعتبار یک ماهه.</div><ul><li>اعتبار یک‌ماهه لایسنس</li><li>دسترسی کامل به امکانات PM9</li><li>تمدید ماهانه در صورت نیاز</li><li>امکان استفاده از حداکثر ۱ حساب معاملاتی MT5 (دمو و/یا ریل) روی یک سیستم دارای لایسنس.</li></ul><a class="btn btn-ghost" data-purchase-link="" data-umami-event="license_request" data-umami-event-plan="monthly" href="mailto:pm9support@gmail.com?subject=PM9%20Monthly%20License">درخواست خرید لایسنس</a></article>
 </div>
-<p class="pricing-disclaimer">قیمت‌ها در این نسخه به دلار آمریکا نمایش داده می‌شوند و پرداخت با تتر (USDT) پذیرفته می‌شود. قیمت اصلی خط‌خورده، در صورت درج، مبلغ قبل از تخفیف است و قیمت نهایی مبلغ قابل پرداخت خواهد بود.</p>
 </div>
 </section>
 <section class="payment-section" id="payment">
