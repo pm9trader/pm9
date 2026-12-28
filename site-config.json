@@ -1,0 +1,26 @@
+{
+  "version": "19.41",
+  "contactEmail": "pm9support@gmail.com",
+  "telegramUrl": "",
+  "pricing": {
+    "monthly": "",
+    "monthlyOriginal": "",
+    "annual": "",
+    "annualOriginal": "",
+    "lifetime": "",
+    "lifetimeOriginal": ""
+  },
+  "payment": {
+    "title": "پرداخت رمزارزی و فعال‌سازی لایسنس",
+    "intro": "پرداخت لایسنس PM9 Trade Manager از طریق رمزارز، از جمله USDT (تتر)، پذیرفته می‌شود.",
+    "stepsLabel": "برای خرید لایسنس:",
+    "step1Title": "ارسال اطلاعات لایسنس",
+    "step1": "شناسه سخت‌افزاری (Hardware ID) و اطلاعات موردنیاز نمایش‌داده‌شده در صفحه License نرم‌افزار را برای ما ایمیل کنید.",
+    "step2Title": "انجام پرداخت",
+    "step2": "پرداخت را انجام دهید و لینک تراکنش (TXID) را برای ما ارسال کنید.",
+    "step3Title": "دریافت لایسنس",
+    "step3": "پس از تأیید پرداخت، لایسنس شما صادر و از طریق ایمیل ارسال می‌شود.",
+    "contactLabel": "تماس:",
+    "secureNote": "لایسنس پس از تأیید پرداخت صادر می‌شود."
+  }
+}
