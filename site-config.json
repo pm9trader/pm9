@@ -1,14 +1,14 @@
 {
-  "version": "19.41",
+  "version": "20.16",
   "contactEmail": "pm9support@gmail.com",
-  "telegramUrl": "",
+  "telegramUrl": "https://t.me/pm9_fa",
   "pricing": {
-    "monthly": "",
+    "monthly": 4,
     "monthlyOriginal": "",
-    "annual": "",
+    "annual": 12,
     "annualOriginal": "",
-    "lifetime": "",
-    "lifetimeOriginal": ""
+    "lifetime": 29,
+    "lifetimeOriginal": 48
   },
   "payment": {
     "title": "پرداخت رمزارزی و فعال‌سازی لایسنس",
@@ -20,7 +20,7 @@
     "step2": "پرداخت را انجام دهید و لینک تراکنش (TXID) را برای ما ارسال کنید.",
     "step3Title": "دریافت لایسنس",
     "step3": "پس از تأیید پرداخت، لایسنس شما صادر و از طریق ایمیل ارسال می‌شود.",
-    "contactLabel": "تماس:",
+    "contactLabel": "تماس: از طریق ایمیل",
     "secureNote": "لایسنس پس از تأیید پرداخت صادر می‌شود."
   }
 }
